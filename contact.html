@@ -1,1 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Contact</title>
+</head>
+<body>
+   <header id="home">
+    <nav class="nav_bar">
+        <h1 class="logo">BigNova</h1>
+        <ul>
+           <li><a href="#home">Accueil</a></li> 
+            <li><a href="#about">A propos</a></li> 
+             <li><a href="#service">Services</a></li> 
+              <li><a href="contact.html">Contact</a></li> 
+        </ul>
+    </nav>
+    
+   </header>
+    
+   <main>
+     <section id="contact">
+        <h2>Contactez-nous</h2>
+        <form class="contact-form">
+            
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <!--relier entre le label et l'input avec le for et le id-->
+
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="messgae" name="message" rows="5" required></textarea>
+
+            <label>Types de demandes</label>
+                <div class="radio-group" >
+                    <input type="radio" id="formation" name="type" value="formation" checked>
+                    <label for="formation">Formation</label>
+                    <input type="radio" id="partenariat" name="type" value="partenariat">
+                    <label for="partenariat">Partenariat</label>
+            </div>
+            <label type="checkbox"><input type="checkbox" required>
+                    J'accecpte que mes donées soient utlisées pour me contacter
+            </label>
+            <button type="submit">Envoyer</button>
+
+        </form>
+     </section>
+
+   </main>
+   
+   <footer>
+    <p>&copy;2025Big-Nova tous droits reservés</p>     
+   </footer>
+
+
+</body>
+</html>
+
+
 
